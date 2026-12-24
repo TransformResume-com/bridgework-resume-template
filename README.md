@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for social workers and fresh MSW graduates. A centred header sits over two short columns: education, training and skills on the left, and field placements with a community and hours line, research and volunteering on the right. Grey-green book-serif headings over a soft rounded sans body, and the header closes up neatly when the photo is hidden.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for social workers and fresh MSW graduates.
+
+## Keywords
+
+Bridgework resume template, Bridgework resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
